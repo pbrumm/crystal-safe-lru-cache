@@ -2,7 +2,7 @@ version: 2.0
 shards:
   lru-cache:
     git: git@github.com:pbrumm/crystal-lru-cache.git
-    version: 1.0.3+git.commit.0512f3a0c590e4a2cf02b94e23ea2a87b9dd0af7
+    version: 1.0.3+git.commit.4f01ac54d592c3e3321ff1846be0ff1411c9b00a
 
   mt_helpers:
     git: https://github.com/pbrumm/mt_helpers.git
